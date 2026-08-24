@@ -1,0 +1,13 @@
+{
+  "name": "linksmith-checkout-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "stripe": "^22.4.0"
+  }
+}

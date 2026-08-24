@@ -1,0 +1,19 @@
+{
+  "$comment": "Shopify stores with working products.json API. Crawler fetches via API, not HTML scraping.",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "requestDelayMs": 1000,
+  "maxProductsPerCategory": 25,
+  "stores": [
+    "https://www.golftrainingaids.com",
+    "https://www.tourstriker.com",
+    "https://www.golfswag.com",
+    "https://www.superstrokeusa.com",
+    "https://www.eyelinegolf.com"
+  ],
+  "priceBands": {
+    "essentials": [39, 69],
+    "organization": [49, 150],
+    "gifts": [49, 200],
+    "training": [39, 150]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "linksmith",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "crawl": "node scripts/crawler/scrape.mjs",
+    "crawl:clean": "node scripts/crawler/clean.mjs",
+    "crawl:import": "node scripts/crawler/import.mjs"
+  },
+  "dependencies": {
+    "@stripe/stripe-js": "^9.12.1",
+    "framer-motion": "^11.5.4",
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.20",
+    "playwright": "^1.47.0",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.5.4"
+  }
+}

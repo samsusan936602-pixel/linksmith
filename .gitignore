@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local environment
+.env
+.env.local
+.env.*.local
+
+# Crawler working data
+scripts/crawler/.cache/
+scripts/crawler/raw/
+scripts/crawler/output/
+
+# Browser and design artifacts
+.playwright-cli/
+.superpowers/
+.workbuddy/
+output/
+
+# Local worktrees
+.worktrees/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+*.log

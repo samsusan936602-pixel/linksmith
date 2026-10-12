@@ -28,3 +28,6 @@ output/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local deployment retention
+deployment-local/
